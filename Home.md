@@ -1,6 +1,6 @@
 # Welcome to the **Namaste Frontend System Design** wiki!
 
-How web works - 
+### How web works - 
 IPS(internet provider service)- Tower- DNS(domain name system)- & Server-database -ISP-Router- wireless/ optical fiber- Laptop
 How ISP architecture works 
 Global ISP -Regional ISP -Local ISP
@@ -41,7 +41,26 @@ How your web page renders? How is the HTML, CSS, JS rendered when received from 
 * Build the paint tree (4. [paint](https://medium.com/get-started/topics?redirectTo=https%3A%2F%2Fmedium.com%2Fa-layman%2Fhow-browser-works-when-rendering-a-web-page-f49c09bec475%3Fsource%3D--------------------------------------------%26skipOnboarding%3D1#fc2e))
 * Turn layers information into pixels on the screen (5. c[ompositing](https://medium.com/get-started/topics?redirectTo=https%3A%2F%2Fmedium.com%2Fa-layman%2Fhow-browser-works-when-rendering-a-web-page-f49c09bec475%3Fsource%3D--------------------------------------------%26skipOnboarding%3D1#84f9))
 https://medium.com/a-layman/how-browser-works-when-rendering-a-web-page-f49c09bec475
-![](https://miro.medium.com/v2/resize:fit:4800/format:webp/1*M2PbmrQLfnY39hYpp_0z2w.png)Communication Protocols
+![](https://miro.medium.com/v2/resize:fit:4800/format:webp/1*M2PbmrQLfnY39hYpp_0z2w.png)
+
+### Communication Protocols
+![](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f9e43fa-84d5-4875-817c-c2e1af75d16e_1280x1664.gif)
+HTTP (HyperText Transfer Protocol)
+HTTP is a protocol for fetching resources such as HTML documents. It is the foundation of any data exchange on the Web and it is a client-server protocol.
+HTTP/3
+HTTP/3 is the next major revision of the HTTP. It runs on QUIC, a new transport protocol designed for mobile-heavy internet usage. It relies on UDP instead of TCP, which enables faster web page responsiveness. VR applications demand more bandwidth to render intricate details of a virtual scene and will likely benefit from migrating to HTTP/3 powered by QUIC.
+HTTPS (HyperText Transfer Protocol Secure)
+HTTPS extends HTTP and uses encryption for secure communications.
+WebSocket
+WebSocket is a protocol that provides full-duplex communications over TCP. Clients establish WebSockets to receive real-time updates from the back-end services. Unlike REST, which always “pulls” data, WebSocket enables data to be “pushed”. Applications, like online gaming, stock trading, and messaging apps leverage WebSocket for real-time communication.
+TCP (Transmission Control Protocol)
+TCP is is designed to send packets across the internet and ensure the successful delivery of data and messages over networks. Many application-layer protocols build on top of TCP.
+UDP (User Datagram Protocol)
+UDP sends packets directly to a target computer, without establishing a connection first. UDP is commonly used in time-sensitive communications where occasionally dropping packets is better than waiting. Voice and video traffic are often sent using this protocol.
+SMTP (Simple Mail Transfer Protocol)
+SMTP is a standard protocol to transfer electronic mail from one user to another.
+FTP (File Transfer Protocol)
+FTP is used to transfer computer files between client and server. It has separate connections for the control channel and data channel. Reference:https://medium.com/must-know-computer-science/system-design-client-server-communication-674818ca448d
 Rest APIs
 Overview 
 HTTP Req/Res with Headers
