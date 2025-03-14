@@ -16,5 +16,6 @@ Key attributes:
 Examples: Real time system, Notification, Analysis
 https://medium.com/@anoopnayak1/exploring-real-time-communication-in-web-development-short-polling-vs-long-polling-ec571f5e8af8
 https://medium.com/@primedruk312/short-polling-vs-long-polling-1bfae9165cec
-![](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*b3T7Z5GonDo__72j2OUDmQ.png)![](https://miro.medium.com/v2/resize:fit:1400/0*8QDywno3s1x67L2Q.png)
-![](https://dz2cdn1.dzone.com/storage/temp/15389446-1637610523913.png)
+![](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*b3T7Z5GonDo__72j2OUDmQ.png
+
+Real-Time Stock Data Updates with WebSockets ![](https://dz2cdn1.dzone.com/storage/temp/15389446-1637610523913.png)
