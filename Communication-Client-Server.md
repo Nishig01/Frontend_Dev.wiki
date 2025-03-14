@@ -69,3 +69,7 @@ https://medium.com/@primedruk312/short-polling-vs-long-polling-1bfae9165cec
 ![](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*b3T7Z5GonDo__72j2OUDmQ.png)
 
 Real-Time Stock Data Updates with WebSockets ![](https://dz2cdn1.dzone.com/storage/temp/15389446-1637610523913.png)
+
+**Long Polling**
+![](https://www.karanpratapsingh.com/_next/image?url=%2Fstatic%2Fcourses%2Fsystem-design%2Fchapter-III%2Flong-polling-websockets-server-sent-events%2Flong-polling.png&w=3840&q=75)
+https://www.karanpratapsingh.com/courses/system-design/long-polling-websockets-server-sent-events
