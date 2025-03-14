@@ -41,8 +41,7 @@ How your web page renders? How is the HTML, CSS, JS rendered when received from 
 * Build the paint tree (4. [paint](https://medium.com/get-started/topics?redirectTo=https%3A%2F%2Fmedium.com%2Fa-layman%2Fhow-browser-works-when-rendering-a-web-page-f49c09bec475%3Fsource%3D--------------------------------------------%26skipOnboarding%3D1#fc2e))
 * Turn layers information into pixels on the screen (5. c[ompositing](https://medium.com/get-started/topics?redirectTo=https%3A%2F%2Fmedium.com%2Fa-layman%2Fhow-browser-works-when-rendering-a-web-page-f49c09bec475%3Fsource%3D--------------------------------------------%26skipOnboarding%3D1#84f9))
 https://medium.com/a-layman/how-browser-works-when-rendering-a-web-page-f49c09bec475
-
-Communication Protocols
+![](https://miro.medium.com/v2/resize:fit:4800/format:webp/1*M2PbmrQLfnY39hYpp_0z2w.png)Communication Protocols
 Rest APIs
 Overview 
 HTTP Req/Res with Headers
