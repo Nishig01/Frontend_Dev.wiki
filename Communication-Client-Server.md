@@ -14,6 +14,53 @@ Key attributes:
 - Less resource utility
 - Problem with scale
 Examples: Real time system, Notification, Analysis
+![](https://media2.dev.to/cdn-cgi/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fe5j0yhr4nqvg6zb7wygr.png)
+Reference:https://dev.to/simranjit884/understanding-short-polling-a-simple-approach-to-client-server-communication-3ldm
+Server side
+// server.js
+const express = require('express');
+const app = express();
+const port = 3000;
+
+let data = { message: "Hello, World!" };
+
+app.get('/poll', (req, res) => {
+    res.json(data);
+});
+
+app.listen(port, () => {
+    console.log(`Server running at http://localhost:${port}`);
+});
+Client Side
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Short Polling Example</title>
+</head>
+<body>
+    <h1>Short Polling Example</h1>
+    <div id="data"></div>
+
+    <script>
+        function fetchData() {
+            fetch('http://localhost:3000/poll')
+                .then(response => response.json())
+                .then(data => {
+                    document.getElementById('data').innerText = data.message;
+                })
+                .catch(error => console.error('Error fetching data:', error));
+        }
+
+        // Poll the server every 5 seconds
+        setInterval(fetchData, 5000);
+
+        // Initial fetch
+        fetchData();
+    </script>
+</body>
+</html>
+
 https://medium.com/@anoopnayak1/exploring-real-time-communication-in-web-development-short-polling-vs-long-polling-ec571f5e8af8
 https://medium.com/@primedruk312/short-polling-vs-long-polling-1bfae9165cec
 ![](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*b3T7Z5GonDo__72j2OUDmQ.png)
