@@ -16,7 +16,10 @@ Key attributes:
 Examples: Real time system, Notification, Analysis
 ![](https://media2.dev.to/cdn-cgi/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fe5j0yhr4nqvg6zb7wygr.png)
 Reference:https://dev.to/simranjit884/understanding-short-polling-a-simple-approach-to-client-server-communication-3ldm
-Server side
+
+* Server-Side (Node.js with Express)
+First, set up a simple Express server that responds to client requests.
+
 // server.js
 const express = require('express');
 const app = express();
@@ -31,7 +34,7 @@ app.get('/poll', (req, res) => {
 app.listen(port, () => {
     console.log(`Server running at http://localhost:${port}`);
 });
-Client Side
+* Client Side
 <!DOCTYPE html>
 <html lang="en">
 <head>
