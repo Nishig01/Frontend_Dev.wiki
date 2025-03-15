@@ -74,7 +74,25 @@ Real-Time Stock Data Updates with WebSockets ![](https://dz2cdn1.dzone.com/stora
 ![](https://www.karanpratapsingh.com/_next/image?url=%2Fstatic%2Fcourses%2Fsystem-design%2Fchapter-III%2Flong-polling-websockets-server-sent-events%2Flong-polling.png&w=3840&q=75)
 
 **Web Sockets**
-https://www.karanpratapsingh.com/courses/system-design/long-polling-websockets-server-sent-events
+![](https://www.karanpratapsingh.com/_next/image?url=%2Fstatic%2Fcourses%2Fsystem-design%2Fchapter-III%2Flong-polling-websockets-server-sent-events%2Fwebsockets.png&w=3840&q=75)
 
 **Server Sent Events**
 ![](https://www.karanpratapsingh.com/_next/image?url=%2Fstatic%2Fcourses%2Fsystem-design%2Fchapter-III%2Flong-polling-websockets-server-sent-events%2Fserver-sent-events.png&w=3840&q=75)
+-Long live unidirectional communication
+-Single HTTP connection
+
+Uses: Feeds, Notifications, Monitoring dashboard
+
+Challenges: 
+-Browser Compatibility
+-Connection Limit
+-Connection Timeout
+-Background tab behavior
+-Resource utilisation
+-Load balancer
+-Sticky connection
+-Proxy/firewall
+-Testing
+-Broadcasting
+
+https://www.karanpratapsingh.com/courses/system-design/long-polling-websockets-server-sent-events
