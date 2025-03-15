@@ -96,3 +96,18 @@ Challenges:
 -Broadcasting
 
 https://www.karanpratapsingh.com/courses/system-design/long-polling-websockets-server-sent-events
+
+**WEB hooks**
+-Real time communication
+-Event driven
+-POST REST API(payload, authorisation secret)
+-Retry
+-Verification/Acknowledge
+
+Usecases:
+-Notification System.
+-Data Synchronisation.
+-Automation.
+
+![](https://miro.medium.com/v2/resize:fit:635/1*9UWFkbauaRonzmdhxFkSGg.jpeg)
+
