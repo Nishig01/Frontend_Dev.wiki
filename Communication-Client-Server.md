@@ -72,4 +72,9 @@ Real-Time Stock Data Updates with WebSockets ![](https://dz2cdn1.dzone.com/stora
 
 **Long Polling**
 ![](https://www.karanpratapsingh.com/_next/image?url=%2Fstatic%2Fcourses%2Fsystem-design%2Fchapter-III%2Flong-polling-websockets-server-sent-events%2Flong-polling.png&w=3840&q=75)
+
+**Web Sockets**
 https://www.karanpratapsingh.com/courses/system-design/long-polling-websockets-server-sent-events
+
+**Server Sent Events**
+![](https://www.karanpratapsingh.com/_next/image?url=%2Fstatic%2Fcourses%2Fsystem-design%2Fchapter-III%2Flong-polling-websockets-server-sent-events%2Fserver-sent-events.png&w=3840&q=75)
