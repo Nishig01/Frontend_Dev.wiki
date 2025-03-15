@@ -23,10 +23,10 @@ Cross Site Scripting
 ![](https://websitesecuritystore.com/wp-content/uploads/2021/07/cross-site-scripting-examples.svg)
 
 Vulnerabilities & Mitigations
-User session hijacking
-Unauthorised activities
-Capturing keystrokes
-Stealing critical information
-Phishing Attack
+1. User session hijacking
+1. Unauthorised activities
+1. Capturing keystrokes
+1. Stealing critical information
+1. Phishing Attack
 
 
