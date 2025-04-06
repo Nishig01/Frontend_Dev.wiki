@@ -1,6 +1,6 @@
 # Welcome to the **Frontend System Design** wiki!
 
-### How web works - 
+# How web works - 
 IPS(internet provider service)- Tower- DNS(domain name system)- & Server-database -ISP-Router- wireless/ optical fiber- Laptop
 How ISP architecture works 
 Global ISP -Regional ISP -Local ISP
@@ -22,7 +22,7 @@ Server->
 TCP -checks if the server is available
 server sends back syn+acknowledgement
 
-How websites works-->
+##How websites works-->
 1. Initially a DNS request is made where we get to know the IP address.
 2. We do TCP handshake to check if server is available.
 3. SSL handshake. urls with https:// do extra handshake known as SSL handshake for security purposes to encrypt data we are exchanging..
@@ -43,7 +43,45 @@ How your web page renders? How is the HTML, CSS, JS rendered when received from 
 https://medium.com/a-layman/how-browser-works-when-rendering-a-web-page-f49c09bec475
 ![](https://miro.medium.com/v2/resize:fit:4800/format:webp/1*M2PbmrQLfnY39hYpp_0z2w.png)
 
-### Communication Protocols
+# Communication Protocols
+HTTP - (Web browsing)
+TCP Connection -the initial communication (are you available)
+HTTP REQ
+HTTP RES
+
+HTTP/3 - (Header Compression, Faster, Improved Performance, Better network Congestion) (IOT)
+(QUIC)
+UDP connection is established
+
+HTTPS - (Web browsing)
+TCP Connection
+public key
+session key
+encrypted data
+
+WebSocket - once http connection is done it upgrades to web socket (for live chat)
+HTTP Upgrade
+Full Duplex
+
+TCP - ensures no packet is dropped while communication. we can consider this as path
+This happens in 3 stages
+SYN - are you available
+SYN+ACK
+ACK
+
+UDP - doesn't guarantee package transfer (it may get drop). Its fast.
+Req
+Res
+
+SMTP - (email)
+sender ->SMTP Server -> receiver
+
+FTP - (uploading docs)
+Control Channel
+Data Channel
+
+![](https://i.ytimg.com/vi/P6SZLcGE4us/hqdefault.jpg)
+
 ![](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f9e43fa-84d5-4875-817c-c2e1af75d16e_1280x1664.gif)
 1. HTTP (HyperText Transfer Protocol)
 HTTP is a protocol for fetching resources such as HTML documents. It is the foundation of any data exchange on the Web and it is a client-server protocol.
