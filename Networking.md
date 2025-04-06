@@ -1,4 +1,4 @@
-# Welcome to the **Namaste Frontend System Design** wiki!
+# Welcome to the **Frontend System Design** wiki!
 
 ### How web works - 
 IPS(internet provider service)- Tower- DNS(domain name system)- & Server-database -ISP-Router- wireless/ optical fiber- Laptop
