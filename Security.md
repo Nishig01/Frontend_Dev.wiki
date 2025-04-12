@@ -249,3 +249,34 @@ There should be proper deserialization
 ![CORS](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQokJ_1p8g2ttU_E4dXu1eCrw-Pop2h4SCRzg&s)
 
 use npm core
+---------------------------------------------------------------------------------------
+
+Cross -site request forging (CSRF)
+[CSRF](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPN_eoP0RyULE7_tlAonHh-Sb2UwiRW-OA3w&s)
+
+Reasons 
+* Statelessness of HTTP
+* User authentication the information from cookies can be manipulated and server can execute it without knowing it is not from its own website
+
+Vunerabilities
+* Get API call to update data or perform action
+if url is already logged in on the website 
+
+//GET request
+http://bank.com/funtransfer?accId=21312&amount=10000
+<a href="/>Offer Clime Me! </a>
+
+<img src=""/>
+
+<form action="" method="POST">
+  <input type="hidden" name="accId" value="123123"/>
+  <input type="hidden" name="amount" value="123123"/>
+  <input type="submit" value="Click for offer"/>
+</form>
+
+* Mitigation
+1. Anti-CSRF token --> using token only response
+ [CSRF token](https://miro.medium.com/v2/resize:fit:1400/1*RtaGZC2IxTsIHgqW21udBw.png)
+
+1. SameSite Cookies
+setHeader('Set-Cookie', 'SameSite=Strict (doesn't allow even if its different domain , subdomain) /Lax (allows cross site)/ None (its open to anything); Secure');
