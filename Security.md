@@ -286,3 +286,4 @@ setHeader('Set-Cookie', 'SameSite=Strict (doesn't allow even if its different do
 1. Use CSP headers
 
 Don't allow browsers to remember the passwords
+Please don't use /get to update info.
