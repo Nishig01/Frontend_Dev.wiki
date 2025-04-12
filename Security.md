@@ -280,3 +280,9 @@ http://bank.com/funtransfer?accId=21312&amount=10000
 
 1. SameSite Cookies
 setHeader('Set-Cookie', 'SameSite=Strict (doesn't allow even if its different domain , subdomain) /Lax (allows cross site)/ None (its open to anything); Secure');
+
+1. Always check referer -if it comes from own site allow. if not throw error.
+1. Use Captcha
+1. Use CSP headers
+
+Don't allow browsers to remember the passwords
