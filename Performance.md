@@ -1,14 +1,14 @@
 * Why performance?
- >> User Experience 
- >> Productivity
- >> Customer Satisfaction
- >> Revenue & Profitability
- >> Operational Costs
- >> Competitive Advantage
- >> Search engine rankings are based on performance
- >> Business Metrics
-  >>> Session time 
-  >>> Bounce Rate (people may want to use it but because of performance may bounce back)
+ * >> User Experience 
+*  >> Productivity
+*  >> Customer Satisfaction
+*  >> Revenue & Profitability
+*  >> Operational Costs
+*  >> Competitive Advantage
+*  >> Search engine rankings are based on performance
+*  >> Business Metrics
+*   >>> Session time 
+*   >>> Bounce Rate (people may want to use it but because of performance may bounce back)
 
 Understanding your users
 * The device they are using
@@ -43,3 +43,51 @@ Browser  at asset level, may not be using best practices/ Network layer / Server
 * Rendering Pattern
 ------------------------------------------------------------------------------------
 ## PERFORMANCE TOOLS
+1. Developer Mode
+1. Simulated Data
+1. Real User Data
+
+Real User Data=
+* CRUX -Chrome User Experience Report
+[CRUX](https://developer.chrome.com/docs/crux/dashboard)
+* [PageSpeed.web.dev](https://pagespeed.web.dev)
+* requestMetrics.com
+* https://requestmetrics.com
+* [microsoft clarity](https://clarity.microsoft.com)
+* Sentry
+* Google analytics
+* new relic
+
+Simulate data-
+* webpagetest.org (region wise simulation)
+
+Developer Mode-
+* Lighthouse
+* Network Tab
+* Performance Tab
+* Test in incognito mode
+* pull the inspect out
+* Devices -Mobile / Desktop
+1. Use lighthouse
+1. Use Network tab (Priority, time tab)
+1. Using different thresholds in network tab
+1. Check in Disable cache in Network tab
+1. In Performance tab - using snapshot, memory
+
+***
+
+## Network Optimization
+1. Critical Rendering Path
+1. Minimize HTTP requests
+1. Avoid Redirection
+1. Resource Hinting
+1. Fetch Priority
+1. Early Hints
+1. HTTP upgrade methods (http 1.1 vs http2 vs http3)
+1. Compression: brotli/ gzip
+1. HTTP caching: Cache Control
+1. Caching using Service Worker
+
+###  Critical Rendering Path
+
+
